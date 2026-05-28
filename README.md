@@ -13,6 +13,10 @@ The solution addresses both the technical and business requirements of fraud det
 * **Evaluation:** Assessed model performance using Precision-Recall AUC (PR-AUC) and F1-score to effectively balance catching fraudsters while minimizing false positives (customer friction).
 * **Business Strategy:** Identified key fraud indicators (e.g., `TRANSFER` and `CASH_OUT` patterns, total balance drainage) and proposed infrastructure defenses, including real-time API scoring, targeted Multi-Factor Authentication (MFA), and velocity limits.
 
+---
+## Drive Link :- https://drive.google.com/drive/folders/1v3LllIpMWvPE9B1MkpMAOgYJGRFJnPLu?usp=sharing
+
+
 ## 🛠️ Languages & Tools Used
 
 * **Programming Language:** Python
@@ -20,6 +24,7 @@ The solution addresses both the technical and business requirements of fraud det
 * **Machine Learning:** Scikit-Learn, XGBoost
 * **Data Visualization:** Matplotlib, Seaborn
 * **Development Environment:** Jupyter Notebook
+
 
 
 ### 🧠 What We Done
