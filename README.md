@@ -1,21 +1,28 @@
-# Bank Fraud Detection Using Machine Learning | End-to-End Data Science Interview Project | Python
+# Bank Fraud Detection Using Machine Learning | End-to-End Data Science Project | Python
 
-![SQL_Thumbnail](https://github.com/user-attachments/assets/6e85eb86-03b2-40f9-8f44-931b22c0c70b)
+## 📌 What is this project?
 
-Learn how to build a **Bank Fraud Detection Project** using Machine Learning in Python! 🚀  
-In this full end-to-end tutorial, we solve a real-world financial fraud problem and show how ML models can help banks detect suspicious transactions and prevent monetary loss.
+This project is a machine learning solution designed to proactively detect fraudulent financial transactions. Using a massive dataset of over 6.3 million records, the objective is to identify anomalous behaviors, accurately predict fraud, and provide actionable business insights to help the company reduce financial risk and update its security infrastructure.
 
-This Fraud Detection Machine Learning Project is perfect for data science, AI, and ML enthusiasts who want to build a strong portfolio project and learn how fraud analytics works in real banking systems — especially useful for **data science interview assignments**.
+## 💡 Solution
 
-📺 **YouTube Link:** [Watch the Tutorial](https://youtu.be/7lPNOP4dFN0?si=1J7DSQBrMAbXkoTD)
+The solution addresses both the technical and business requirements of fraud detection:
 
----
+* **Data Processing:** Cleaned missing values, managed extreme outliers, and eliminated multi-collinearity using Variance Inflation Factor (VIF) to stabilize the dataset.
+* **Modeling:** Developed a robust ensemble machine learning model (XGBoost/Random Forest) specifically tuned to handle extreme class imbalance.
+* **Evaluation:** Assessed model performance using Precision-Recall AUC (PR-AUC) and F1-score to effectively balance catching fraudsters while minimizing false positives (customer friction).
+* **Business Strategy:** Identified key fraud indicators (e.g., `TRANSFER` and `CASH_OUT` patterns, total balance drainage) and proposed infrastructure defenses, including real-time API scoring, targeted Multi-Factor Authentication (MFA), and velocity limits.
 
-## What This Project Covers
+## 🛠️ Languages & Tools Used
 
-We cover the **entire pipeline** — from understanding raw transaction data to building high-performance fraud detection models — explained step-by-step in a practical, interview-ready approach.
+* **Programming Language:** Python
+* **Data Manipulation:** Pandas, NumPy
+* **Machine Learning:** Scikit-Learn, XGBoost
+* **Data Visualization:** Matplotlib, Seaborn
+* **Development Environment:** Jupyter Notebook
 
-### 🧠 What You’ll Learn
+
+### 🧠 What We Done
 
 - ✅ How to understand and frame a real fraud detection business problem  
 - ✅ Perform in-depth Exploratory Data Analysis (EDA) on transaction data  
@@ -28,16 +35,4 @@ We cover the **entire pipeline** — from understanding raw transaction data to 
 - ✅ Test model performance using confusion matrix & fraud recall metrics  
 - ✅ Understand how ML fraud systems reduce financial risk in production  
 
-### 🧩 Tools & Libraries Used
 
-Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | XGBoost | Joblib
-
-💼 Project Type:
-
-Machine Learning | Data Science | Fraud Analytics | Financial Risk Modeling | Classification | Imbalanced ML | End-to-End Python Project | Interview Preparation
-
-🔔 Don’t Forget To:
-
-👍 Like | 💬 Comment | 🔔 Subscribe for more AI, ML, and Data Science Projects: @SouvikChai
-
-📢 Share this project with your friends who are learning Machine Learning, Data Science and Python!
